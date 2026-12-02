@@ -1,0 +1,20 @@
+[project]
+name = "aoc26"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Lacuna", email = "72464187+lacuna-exe@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ruff>=0.17.6",
+    "ty>=1.0.0",
+]
+
+[project.scripts]
+aoc26 = "aoc26:main"
+
+[build-system]
+requires = ["uv_build>=0.12.18,<0.13.0"]
+build-backend = "uv_build"
